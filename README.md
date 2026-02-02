@@ -1,16 +1,13 @@
-## Hi there 👋
+## Howdy 👋
 
-<!--
-**romoo79/romoo79** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+### Cytometry in R - Starter Questions
 
-Here are some ideas to get you started:
+Location - Bryan, Texas, USA
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+Job - Flow Core Manager at Texas A&M HSC
+
+- Favorite Fluorophore: Pacific Blue - low spillover spread and sounds relaxing
+
+- Previous coding experience: I tried "Vibe Coding" .... does that count?
+
+- What you hope to get from this course: an inexpensive way to analyze data but one that is customizable and highly tweakable and hopefully understand the algorithms more with the goal, of course, more robust data analysis, that I can share with others. 
